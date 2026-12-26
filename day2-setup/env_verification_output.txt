@@ -1,0 +1,37 @@
+============================================================
+WEEK 1 BASELINE - ENVIRONMENT VERIFICATION REPORT
+============================================================
+Operating System : Windows-11-10.0.26300-SP0
+Architecture     : AMD64
+Python Executable: C:\Users\Kiruthika Nimal Gopi\anaconda3\python.exe
+Working Directory: C:\Users\Kiruthika Nimal Gopi\OneDrive\Desktop\NVIDIA\Week-1-Baseline
+------------------------------------------------------------
+[PASS] Python: 3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]
+[PASS] pip: pip 26.1.2 from C:\Users\Kiruthika Nimal Gopi\anaconda3\Lib\site-packages\pip (python 3.14)
+[PASS] Jupyter (C:\Users\Kiruthika Nimal Gopi\anaconda3\Scripts\jupyter.EXE):
+       Selected Jupyter core packages...
+       IPython          : 9.15.0
+       ipykernel        : 6.31.0
+       ipywidgets       : 8.1.7
+       jupyter_client   : 8.9.1
+       jupyter_core     : 5.9.1
+       jupyter_server   : 2.20.0
+       jupyterlab       : 4.5.9
+       nbclient         : 0.11.0
+       nbconvert        : 7.17.1
+       nbformat         : 5.10.4
+       notebook         : 7.5.7
+       qtconsole        : 5.7.2
+       traitlets        : 5.15.0
+       Installed Jupyter-related packages:
+         - notebook: 7.5.7
+         - jupyterlab: 4.5.9
+         - ipykernel: 6.31.0
+         - nbconvert: 7.17.1
+         - nbformat: 5.10.4
+[PASS] Git: git version 2.55.0.windows.4
+       Current Git branch: main
+       Origin remote     : https://github.com/kiruthika-nimal/Week-1-Baseline.git
+------------------------------------------------------------
+SUMMARY: 4/4 checks passed - READY
+============================================================
