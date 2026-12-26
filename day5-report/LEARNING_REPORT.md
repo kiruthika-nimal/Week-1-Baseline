@@ -70,7 +70,7 @@ Establish a verified Week 1 baseline for Domain 1 (AI & Data Intelligence) by:
 | Day 2 | Environment verification | Completed | `4/4 checks passed - READY` (`Python 3.14.6`, `pip 26.1.2`, `jupyter_core 5.9.1`, `notebook 7.5.7`, `jupyterlab 4.5.9`, `ipykernel 6.31.0`, `nbconvert 7.17.1`, `nbformat 5.10.4`, `Git 2.55.0.windows.4`) | Optional: capture screenshot if required by college |
 | Day 3 | Variables, types & I/O notebook | Completed (with sample demo) | All 4 code cells executed cleanly; sample demo labeled `[SAMPLE INPUT - NOT REAL STUDENT DATA]` (`8.0 hrs` total, `1.60 hrs/day` avg) | Optional: run `run_interactive()` with real personal inputs |
 | Day 4 | Five conditional & loop exercises + tests | Completed | `Ran 18 tests in 0.001s` — `OK` (18/18 passed) | Review solutions to be ready to explain each function |
-| Day 5 | Learning report & README | Drafted with real proofs | Report and `README.md` completed; unverified personal items marked `PENDING` | Add name/ID/date, reflections, screenshots, and peer feedback |
+| Day 5 | Learning report & README | Drafted with real proofs | Report and `README.md` completed; name (`KIRUTHIKA NIMAL G`), date (`2026-12-26`), and blockers (`None`) recorded; remaining personal items marked `PENDING` | Add roll number, Day 1 scores, reflections, screenshots, and peer feedback |
 
 ---
 
@@ -92,6 +92,8 @@ Establish a verified Week 1 baseline for Domain 1 (AI & Data Intelligence) by:
 
 5. **What is one specific concept from Week 1 you want to practice more before Week 2?**  
    `PENDING`
+
+- **Questions or blockers:** None
 
 ---
 
