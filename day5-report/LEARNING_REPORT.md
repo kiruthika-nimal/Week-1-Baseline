@@ -3,9 +3,9 @@
 - **Program:** NVIDIA AI & Technology Student Program
 - **Domain:** Domain 1 — AI & Data Intelligence
 - **Repository:** [kiruthika-nimal/Week-1-Baseline](https://github.com/kiruthika-nimal/Week-1-Baseline)
-- **Student Name:** PENDING
+- **Student Name:** KIRUTHIKA NIMAL G
 - **Roll / Student ID:** PENDING
-- **Submission Date:** PENDING
+- **Submission Date:** 2026-12-26
 
 ---
 
@@ -110,3 +110,4 @@ Establish a verified Week 1 baseline for Domain 1 (AI & Data Intelligence) by:
 - [ ] Add any required screenshots (Jupyter notebook view, terminal output, GitHub repo) to the submission.
 - [ ] Fill in your name, student/roll ID, submission date, personal reflections, and peer feedback in this report.
 - [ ] Review Python collections (`list`, `dict`, `set`, tuples), functions, and file handling to prepare for Week 2.
+
