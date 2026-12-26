@@ -1,0 +1,23 @@
+test_grade_boundaries (test_exercises.TestClassifyScore.test_grade_boundaries) ... ok
+test_invalid_type_raises (test_exercises.TestClassifyScore.test_invalid_type_raises) ... ok
+test_out_of_range_raises (test_exercises.TestClassifyScore.test_out_of_range_raises) ... ok
+test_case_insensitivity (test_exercises.TestCountVowelsAndConsonants.test_case_insensitivity) ... ok
+test_empty_and_non_alpha (test_exercises.TestCountVowelsAndConsonants.test_empty_and_non_alpha) ... ok
+test_mixed_text_with_symbols (test_exercises.TestCountVowelsAndConsonants.test_mixed_text_with_symbols) ... ok
+test_invalid_n_raises (test_exercises.TestFizzBuzz.test_invalid_n_raises) ... ok
+test_sequence_of_1 (test_exercises.TestFizzBuzz.test_sequence_of_1) ... ok
+test_sequence_to_15 (test_exercises.TestFizzBuzz.test_sequence_to_15) ... ok
+test_find_primes_below_2 (test_exercises.TestPrimes.test_find_primes_below_2) ... ok
+test_find_primes_up_to_30 (test_exercises.TestPrimes.test_find_primes_up_to_30) ... ok
+test_is_prime_small_values (test_exercises.TestPrimes.test_is_prime_small_values) ... ok
+test_empty_list (test_exercises.TestSumUntilThreshold.test_empty_list) ... ok
+test_exact_match (test_exercises.TestSumUntilThreshold.test_exact_match) ... ok
+test_negative_inputs_raise (test_exercises.TestSumUntilThreshold.test_negative_inputs_raise) ... ok
+test_stops_when_threshold_reached (test_exercises.TestSumUntilThreshold.test_stops_when_threshold_reached) ... ok
+test_threshold_not_reached (test_exercises.TestSumUntilThreshold.test_threshold_not_reached) ... ok
+test_zero_threshold_uses_no_items (test_exercises.TestSumUntilThreshold.test_zero_threshold_uses_no_items) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.001s
+
+OK
